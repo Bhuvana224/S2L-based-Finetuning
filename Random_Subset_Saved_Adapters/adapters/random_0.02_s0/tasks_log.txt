@@ -1,0 +1,241 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795739388.602411   10724 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795739391.182622   10724 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+W1127 00:29:52.989000 10724 torch/utils/_pytree.py:630] <enum 'KernelPreference'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+W1127 00:29:53.036000 10724 torch/utils/_pytree.py:630] <enum 'ScaleCalculationMode'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+`torch_dtype` is deprecated! Use `dtype` instead!
+trainable params: 8,798,208 || all params: 502,830,976 || trainable%: 1.7497
+gsm8k: 7000 train / 300 test
+wikisql: 8000 train / 300 test
+xsum: 8000 train / 300 test
+pubmedqa: 700 train / 300 test
+
+=== zero-shot base model ===
+    eval gsm8k: 0.033   e.g. pred='Carmen has $100. Samantha has $100 + $25 = $125. Daisy has $125 + $50 = $175. To'
+    eval wikisql: 0.013   e.g. pred='SELECT Against FROM Millewa WHERE Wins < 3;'
+    eval xsum: 0.141   e.g. pred='Dr Sarandev Bhambra was singled out by Zack Davies, who was heard saying "white '
+    eval pubmedqa: 0.547   e.g. pred='Yes, topical N-acety'
+
+=== Stage 1/4: gsm8k | 7000 new + 0 replay rows ===
+The model is already on multiple devices. Skipping the move to device specified in `args`.
+{'loss': 0.5211, 'grad_norm': 0.8026975989341736, 'learning_rate': 0.00014074074074074076, 'epoch': 0.05}
+{'loss': 0.4611, 'grad_norm': 0.630719780921936, 'learning_rate': 0.00019990142983104358, 'epoch': 0.09}
+{'loss': 0.4556, 'grad_norm': 0.575169026851654, 'learning_rate': 0.00019929976014838389, 'epoch': 0.14}
+{'loss': 0.4395, 'grad_norm': 0.5858678817749023, 'learning_rate': 0.00019815447184204127, 'epoch': 0.18}
+{'loss': 0.4343, 'grad_norm': 0.6403473019599915, 'learning_rate': 0.00019647183481691661, 'epoch': 0.23}
+{'loss': 0.4224, 'grad_norm': 0.5664278268814087, 'learning_rate': 0.0001942610607047641, 'epoch': 0.27}
+{'loss': 0.4243, 'grad_norm': 0.5856188535690308, 'learning_rate': 0.00019153425243491928, 'epoch': 0.32}
+{'loss': 0.4219, 'grad_norm': 0.48463064432144165, 'learning_rate': 0.00018830633797655842, 'epoch': 0.37}
+{'loss': 0.4366, 'grad_norm': 0.5852318406105042, 'learning_rate': 0.00018459498861521736, 'epoch': 0.41}
+{'loss': 0.4205, 'grad_norm': 0.7090033292770386, 'learning_rate': 0.00018042052221096743, 'epoch': 0.46}
+{'loss': 0.4362, 'grad_norm': 0.5917285084724426, 'learning_rate': 0.00017580579196786373, 'epoch': 0.5}
+{'loss': 0.4305, 'grad_norm': 0.6123324036598206, 'learning_rate': 0.0001707760613235991, 'epoch': 0.55}
+{'loss': 0.4085, 'grad_norm': 0.5697056651115417, 'learning_rate': 0.00016535886564428366, 'epoch': 0.59}
+{'loss': 0.4305, 'grad_norm': 0.5176440477371216, 'learning_rate': 0.0001595838614815043, 'epoch': 0.64}
+{'loss': 0.407, 'grad_norm': 0.5240272879600525, 'learning_rate': 0.0001534826642169099, 'epoch': 0.69}
+{'loss': 0.4313, 'grad_norm': 0.6313077211380005, 'learning_rate': 0.00014708867498314015, 'epoch': 0.73}
+{'loss': 0.4038, 'grad_norm': 0.5595617890357971, 'learning_rate': 0.00014043689780862272, 'epoch': 0.78}
+{'loss': 0.4021, 'grad_norm': 0.4920758605003357, 'learning_rate': 0.00013356374798728437, 'epoch': 0.82}
+{'loss': 0.4143, 'grad_norm': 0.549983024597168, 'learning_rate': 0.0001265068527222589, 'epoch': 0.87}
+{'loss': 0.4231, 'grad_norm': 0.513176441192627, 'learning_rate': 0.000119304845134973, 'epoch': 0.91}
+{'loss': 0.4084, 'grad_norm': 0.5099363327026367, 'learning_rate': 0.00011199715276731093, 'epoch': 0.96}
+{'loss': 0.3945, 'grad_norm': 0.5416190028190613, 'learning_rate': 0.00010462378173470813, 'epoch': 1.0}
+{'loss': 0.3404, 'grad_norm': 0.6309314370155334, 'learning_rate': 9.722509771183151e-05, 'epoch': 1.05}
+{'loss': 0.3238, 'grad_norm': 0.5720475316047668, 'learning_rate': 8.984160494984506e-05, 'epoch': 1.1}
+{'loss': 0.3344, 'grad_norm': 0.6231657266616821, 'learning_rate': 8.251372453503593e-05, 'epoch': 1.14}
+{'loss': 0.3299, 'grad_norm': 0.5931546688079834, 'learning_rate': 7.52815731027278e-05, 'epoch': 1.19}
+{'loss': 0.3276, 'grad_norm': 0.6410049200057983, 'learning_rate': 6.818474321791817e-05, 'epoch': 1.23}
+{'loss': 0.3307, 'grad_norm': 0.6867709755897522, 'learning_rate': 6.126208662494875e-05, 'epoch': 1.28}
+{'loss': 0.3232, 'grad_norm': 0.5726891756057739, 'learning_rate': 5.455150155281513e-05, 'epoch': 1.32}
+{'loss': 0.3455, 'grad_norm': 0.6485207080841064, 'learning_rate': 4.808972524051526e-05, 'epoch': 1.37}
+{'loss': 0.3182, 'grad_norm': 0.7066332101821899, 'learning_rate': 4.1912132818262974e-05, 'epoch': 1.42}
+{'loss': 0.3265, 'grad_norm': 0.6015674471855164, 'learning_rate': 3.605254364559374e-05, 'epoch': 1.46}
+{'loss': 0.3299, 'grad_norm': 0.5565875172615051, 'learning_rate': 3.054303616657076e-05, 'epoch': 1.51}
+{'loss': 0.3334, 'grad_norm': 0.5899826288223267, 'learning_rate': 2.5413772295668225e-05, 'epoch': 1.55}
+{'loss': 0.3188, 'grad_norm': 0.8078809380531311, 'learning_rate': 2.069283229573724e-05, 'epoch': 1.6}
+{'loss': 0.3308, 'grad_norm': 0.5538976788520813, 'learning_rate': 1.6406061052016265e-05, 'epoch': 1.64}
+{'loss': 0.3114, 'grad_norm': 0.5570822358131409, 'learning_rate': 1.257692658376417e-05, 'epoch': 1.69}
+{'loss': 0.3107, 'grad_norm': 0.6478344202041626, 'learning_rate': 9.226391568095305e-06, 'epoch': 1.74}
+{'loss': 0.314, 'grad_norm': 0.6877068877220154, 'learning_rate': 6.372798579363326e-06, 'epoch': 1.78}
+{'loss': 0.329, 'grad_norm': 0.6644629836082458, 'learning_rate': 4.031769672352326e-06, 'epoch': 1.83}
+{'loss': 0.3171, 'grad_norm': 0.7434916496276855, 'learning_rate': 2.2161208590096403e-06, 'epoch': 1.87}
+{'loss': 0.3374, 'grad_norm': 0.6499122977256775, 'learning_rate': 9.357919469191845e-07, 'epoch': 1.92}
+{'loss': 0.3397, 'grad_norm': 0.7505438923835754, 'learning_rate': 1.9779212361584753e-07, 'epoch': 1.96}
+{'train_runtime': 4597.7194, 'train_samples_per_second': 3.045, 'train_steps_per_second': 0.191, 'train_loss': 0.37819502125047655, 'epoch': 2.0}
+100% 876/876 [1:16:37<00:00,  5.25s/it]
+  trained in 76.7 min
+    eval gsm8k: 0.363   e.g. pred='Samantha has $100 + $25 = $<<100+25=125>>125.\nDaisy has $125 + $50 = $<<125+50=1'
+    eval wikisql: 0.013   e.g. pred='SELECT Against FROM Millewa WHERE Byes < 3'
+    eval xsum: 0.138   e.g. pred='A 25-year-old dentist from Leeds was attacked by a man who claimed to be a "cowa'
+    eval pubmedqa: 0.503   e.g. pred='Yes, topical N-acety'
+
+=== Stage 2/4: wikisql | 8000 new + 140 replay rows ===
+The model is already on multiple devices. Skipping the move to device specified in `args`.
+{'loss': 0.5503, 'grad_norm': 2.079664707183838, 'learning_rate': 0.00012258064516129034, 'epoch': 0.04}
+{'loss': 0.2112, 'grad_norm': 1.4464446306228638, 'learning_rate': 0.00019996758157199573, 'epoch': 0.08}
+{'loss': 0.1767, 'grad_norm': 0.950099527835846, 'learning_rate': 0.00019960311560501454, 'epoch': 0.12}
+{'loss': 0.1711, 'grad_norm': 1.3332891464233398, 'learning_rate': 0.00019883514207036956, 'epoch': 0.16}
+{'loss': 0.1493, 'grad_norm': 1.3636785745620728, 'learning_rate': 0.0001976667721471752, 'epoch': 0.2}
+{'loss': 0.1928, 'grad_norm': 1.1320326328277588, 'learning_rate': 0.00019610273908200683, 'epoch': 0.24}
+{'loss': 0.1384, 'grad_norm': 1.032718539237976, 'learning_rate': 0.00019414937901378982, 'epoch': 0.28}
+{'loss': 0.153, 'grad_norm': 1.1707582473754883, 'learning_rate': 0.00019181460530512441, 'epoch': 0.31}
+{'loss': 0.1638, 'grad_norm': 0.7319130897521973, 'learning_rate': 0.00018910787648403465, 'epoch': 0.35}
+{'loss': 0.1428, 'grad_norm': 0.9236626029014587, 'learning_rate': 0.00018604015792601396, 'epoch': 0.39}
+{'loss': 0.1323, 'grad_norm': 1.3141560554504395, 'learning_rate': 0.0001826238774315995, 'epoch': 0.43}
+{'loss': 0.1292, 'grad_norm': 0.8042711615562439, 'learning_rate': 0.00017887287487943754, 'epoch': 0.47}
+{'loss': 0.1316, 'grad_norm': 0.7304129004478455, 'learning_rate': 0.00017480234615880247, 'epoch': 0.51}
+{'loss': 0.1052, 'grad_norm': 0.9073626399040222, 'learning_rate': 0.00017042878160870829, 'epoch': 0.55}
+{'loss': 0.1562, 'grad_norm': 1.1466549634933472, 'learning_rate': 0.00016576989921300418, 'epoch': 0.59}
+{'loss': 0.1303, 'grad_norm': 0.8685687184333801, 'learning_rate': 0.00016084457282209243, 'epoch': 0.63}
+{'loss': 0.1096, 'grad_norm': 0.687342643737793, 'learning_rate': 0.00015567275569205218, 'epoch': 0.67}
+{'loss': 0.1202, 'grad_norm': 0.7479486465454102, 'learning_rate': 0.00015027539965092477, 'epoch': 0.71}
+{'loss': 0.1448, 'grad_norm': 1.1376543045043945, 'learning_rate': 0.0001446743702196304, 'epoch': 0.75}
+{'loss': 0.1459, 'grad_norm': 0.918175995349884, 'learning_rate': 0.00013889235803137364, 'epoch': 0.79}
+{'loss': 0.1335, 'grad_norm': 0.8857042789459229, 'learning_rate': 0.0001329527869083926, 'epoch': 0.83}
+{'loss': 0.1214, 'grad_norm': 0.7886307239532471, 'learning_rate': 0.00012687971896844575, 'epoch': 0.86}
+{'loss': 0.1411, 'grad_norm': 0.7886503338813782, 'learning_rate': 0.00012069775714546559, 'epoch': 0.9}
+{'loss': 0.1043, 'grad_norm': 0.9998257756233215, 'learning_rate': 0.00011443194551928266, 'epoch': 0.94}
+{'loss': 0.1239, 'grad_norm': 1.381593942642212, 'learning_rate': 0.00010810766785819946, 'epoch': 0.98}
+{'loss': 0.0991, 'grad_norm': 0.7315449118614197, 'learning_rate': 0.00010175054478543393, 'epoch': 1.02}
+{'loss': 0.0636, 'grad_norm': 1.0025089979171753, 'learning_rate': 9.538632998602745e-05, 'epoch': 1.06}
+{'loss': 0.0521, 'grad_norm': 0.642227292060852, 'learning_rate': 8.904080587469868e-05, 'epoch': 1.1}
+{'loss': 0.0618, 'grad_norm': 0.9336583614349365, 'learning_rate': 8.273967914730909e-05, 'epoch': 1.14}
+{'loss': 0.0761, 'grad_norm': 0.3379653990268707, 'learning_rate': 7.650847663907733e-05, 'epoch': 1.18}
+{'loss': 0.0776, 'grad_norm': 0.9174352288246155, 'learning_rate': 7.037244191143661e-05, 'epoch': 1.22}
+{'loss': 0.0612, 'grad_norm': 0.9542650580406189, 'learning_rate': 6.435643298647802e-05, 'epoch': 1.26}
+{'loss': 0.0433, 'grad_norm': 0.3100128769874573, 'learning_rate': 5.8484821643273036e-05, 'epoch': 1.3}
+{'loss': 0.0523, 'grad_norm': 0.8854114413261414, 'learning_rate': 5.278139468404133e-05, 'epoch': 1.34}
+{'loss': 0.0548, 'grad_norm': 0.5663514733314514, 'learning_rate': 4.726925757015017e-05, 'epoch': 1.38}
+{'loss': 0.0536, 'grad_norm': 0.3056696951389313, 'learning_rate': 4.197074081833033e-05, 'epoch': 1.41}
+{'loss': 0.067, 'grad_norm': 0.24412770569324493, 'learning_rate': 3.6907309536312276e-05, 'epoch': 1.45}
+{'loss': 0.0682, 'grad_norm': 2.303823232650757, 'learning_rate': 3.209947646436752e-05, 'epoch': 1.49}
+{'loss': 0.0484, 'grad_norm': 0.10734695941209793, 'learning_rate': 2.7566718875037267e-05, 'epoch': 1.53}
+{'loss': 0.0466, 'grad_norm': 0.8082147836685181, 'learning_rate': 2.3327399667700477e-05, 'epoch': 1.57}
+{'loss': 0.0662, 'grad_norm': 0.8880863785743713, 'learning_rate': 1.9398692977639054e-05, 'epoch': 1.61}
+{'loss': 0.054, 'grad_norm': 0.46258264780044556, 'learning_rate': 1.5796514600969837e-05, 'epoch': 1.65}
+{'loss': 0.0468, 'grad_norm': 0.6956878304481506, 'learning_rate': 1.2535457517302263e-05, 'epoch': 1.69}
+{'loss': 0.0495, 'grad_norm': 0.7072775959968567, 'learning_rate': 9.628732771329573e-06, 'epoch': 1.73}
+{'loss': 0.0445, 'grad_norm': 0.601545512676239, 'learning_rate': 7.088115952851238e-06, 'epoch': 1.77}
+{'loss': 0.0605, 'grad_norm': 0.44387996196746826, 'learning_rate': 4.923899492044437e-06, 'epoch': 1.81}
+{'loss': 0.0616, 'grad_norm': 0.7093809843063354, 'learning_rate': 3.144850963243462e-06, 'epoch': 1.85}
+{'loss': 0.0433, 'grad_norm': 0.3539094924926758, 'learning_rate': 1.7581775661453692e-06, 'epoch': 1.89}
+{'loss': 0.0558, 'grad_norm': 0.4934799075126648, 'learning_rate': 7.694969283334575e-07, 'epoch': 1.93}
+{'loss': 0.0443, 'grad_norm': 0.35621291399002075, 'learning_rate': 1.8281434740247128e-07, 'epoch': 1.97}
+{'train_runtime': 2552.354, 'train_samples_per_second': 6.378, 'train_steps_per_second': 0.399, 'train_loss': 0.1076234560935577, 'epoch': 2.0}
+100% 1018/1018 [42:32<00:00,  2.51s/it]
+  trained in 42.6 min
+    eval gsm8k: 0.330   e.g. pred='Samantha has $100 + $25 = $<<100+25=125>>125.\nDaisy has $125 + $50 = $<<125+50=1'
+    eval wikisql: 0.743   e.g. pred='SELECT AVG Against FROM table WHERE Byes < 3'
+    eval xsum: 0.150   e.g. pred='Zack Davies was sentenced to 14 years in prison for the attempted murder of Dr S'
+    eval pubmedqa: 0.520   e.g. pred='no'
+
+
+
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795750530.222993    6713 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795750532.626877    6713 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+W1127 03:35:34.407000 6713 torch/utils/_pytree.py:630] <enum 'KernelPreference'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+W1127 03:35:34.451000 6713 torch/utils/_pytree.py:630] <enum 'ScaleCalculationMode'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+`torch_dtype` is deprecated! Use `dtype` instead!
+trainable params: 8,798,208 || all params: 502,830,976 || trainable%: 1.7497
+gsm8k: 7000 train / 300 test
+wikisql: 8000 train / 300 test
+xsum: 8000 train / 300 test
+pubmedqa: 700 train / 300 test
+copying earlier rows from /content/S2L-based-Finetuning/Random_Subset_Saved_Adapters/adapters/random_0.02_s0/after_wikisql/results.json: ['base', 'gsm8k', 'wikisql']
+
+=== loaded adapter (after wikisql): evaluating ===
+    eval gsm8k: 0.330   e.g. pred='Samantha has $100 + $25 = $<<100+25=125>>125.\nDaisy has $125 + $50 = $<<125+50=1'
+    eval wikisql: 0.743   e.g. pred='SELECT AVG Against FROM table WHERE Byes < 3'
+    eval xsum: 0.150   e.g. pred='Zack Davies was sentenced to 14 years in prison for the attempted murder of Dr S'
+    eval pubmedqa: 0.520   e.g. pred='no'
+
+=== Stage 3/4: xsum | 8000 new + 300 replay rows ===
+The model is already on multiple devices. Skipping the move to device specified in `args`.
+{'loss': 2.1535, 'grad_norm': 2.26578950881958, 'learning_rate': 0.00011875, 'epoch': 0.04}
+{'loss': 1.8971, 'grad_norm': 2.1144707202911377, 'learning_rate': 0.00019997610799626618, 'epoch': 0.08}
+{'loss': 1.9377, 'grad_norm': 2.0261011123657227, 'learning_rate': 0.0001996447418870803, 'epoch': 0.12}
+{'loss': 1.9709, 'grad_norm': 1.900702953338623, 'learning_rate': 0.0001989247988778475, 'epoch': 0.15}
+{'loss': 1.9643, 'grad_norm': 1.255203366279602, 'learning_rate': 0.00019781908647468845, 'epoch': 0.19}
+{'loss': 1.9588, 'grad_norm': 1.8713884353637695, 'learning_rate': 0.00019633191653881959, 'epoch': 0.23}
+{'loss': 1.9351, 'grad_norm': 1.9845659732818604, 'learning_rate': 0.0001944690884719211, 'epoch': 0.27}
+{'loss': 1.8834, 'grad_norm': 1.8458718061447144, 'learning_rate': 0.00019223786660065836, 'epoch': 0.31}
+{'loss': 1.9119, 'grad_norm': 1.7706719636917114, 'learning_rate': 0.0001896469518485486, 'epoch': 0.35}
+{'loss': 1.8564, 'grad_norm': 1.8379663228988647, 'learning_rate': 0.00018670644780564177, 'epoch': 0.39}
+{'loss': 1.9137, 'grad_norm': 1.9895530939102173, 'learning_rate': 0.0001834278213283312, 'epoch': 0.42}
+{'loss': 1.8929, 'grad_norm': 2.0230698585510254, 'learning_rate': 0.00017982385782293968, 'epoch': 0.46}
+{'loss': 1.8768, 'grad_norm': 1.6498745679855347, 'learning_rate': 0.0001759086113874587, 'epoch': 0.5}
+{'loss': 1.9302, 'grad_norm': 1.5084176063537598, 'learning_rate': 0.0001716973500058682, 'epoch': 0.54}
+{'loss': 1.8478, 'grad_norm': 1.9945255517959595, 'learning_rate': 0.00016720649600875936, 'epoch': 0.58}
+{'loss': 1.9152, 'grad_norm': 1.990402102470398, 'learning_rate': 0.00016245356203244108, 'epoch': 0.62}
+{'loss': 1.8781, 'grad_norm': 1.9406945705413818, 'learning_rate': 0.00015745708272626533, 'epoch': 0.66}
+{'loss': 1.7997, 'grad_norm': 1.6419029235839844, 'learning_rate': 0.00015223654247448732, 'epoch': 0.69}
+{'loss': 1.8574, 'grad_norm': 1.8622710704803467, 'learning_rate': 0.00014681229941451794, 'epoch': 0.73}
+{'loss': 1.8817, 'grad_norm': 1.9690604209899902, 'learning_rate': 0.0001412055060478683, 'epoch': 0.77}
+{'loss': 1.9061, 'grad_norm': 1.8336098194122314, 'learning_rate': 0.00013543802675337421, 'epoch': 0.81}
+{'loss': 1.9548, 'grad_norm': 1.581374168395996, 'learning_rate': 0.00012953235252436763, 'epoch': 0.85}
+{'loss': 1.8621, 'grad_norm': 1.779725193977356, 'learning_rate': 0.00012351151326228768, 'epoch': 0.89}
+{'loss': 1.9339, 'grad_norm': 1.935070514678955, 'learning_rate': 0.00011739898796875383, 'epoch': 0.93}
+{'loss': 1.744, 'grad_norm': 1.6996525526046753, 'learning_rate': 0.00011121861318631762, 'epoch': 0.96}
+{'loss': 1.8744, 'grad_norm': 1.5701568126678467, 'learning_rate': 0.00010499449004493928, 'epoch': 1.0}
+{'loss': 1.4987, 'grad_norm': 1.761469841003418, 'learning_rate': 9.875089027667408e-05, 'epoch': 1.04}
+{'loss': 1.5536, 'grad_norm': 1.9677997827529907, 'learning_rate': 9.251216156507397e-05, 'epoch': 1.08}
+{'loss': 1.5147, 'grad_norm': 1.956274151802063, 'learning_rate': 8.63026325984076e-05, 'epoch': 1.12}
+{'loss': 1.4829, 'grad_norm': 1.7706204652786255, 'learning_rate': 8.014651819695478e-05, 'epoch': 1.16}
+{'loss': 1.5799, 'grad_norm': 2.0446248054504395, 'learning_rate': 7.406782488434285e-05, 'epoch': 1.19}
+{'loss': 1.4557, 'grad_norm': 1.8722363710403442, 'learning_rate': 6.809025727116153e-05, 'epoch': 1.23}
+{'loss': 1.5681, 'grad_norm': 1.9563730955123901, 'learning_rate': 6.223712561592486e-05, 'epoch': 1.27}
+{'loss': 1.482, 'grad_norm': 2.0565037727355957, 'learning_rate': 5.6531254923857236e-05, 'epoch': 1.31}
+{'loss': 1.5386, 'grad_norm': 1.9487360715866089, 'learning_rate': 5.099489593798441e-05, 'epoch': 1.35}
+{'loss': 1.6063, 'grad_norm': 1.9727798700332642, 'learning_rate': 4.564963836963011e-05, 'epoch': 1.39}
+{'loss': 1.5201, 'grad_norm': 1.9228050708770752, 'learning_rate': 4.05163267066874e-05, 'epoch': 1.43}
+{'loss': 1.5458, 'grad_norm': 2.6123013496398926, 'learning_rate': 3.561497892797965e-05, 'epoch': 1.46}
+{'loss': 1.4969, 'grad_norm': 2.0095131397247314, 'learning_rate': 3.0964708440695535e-05, 'epoch': 1.5}
+{'loss': 1.5307, 'grad_norm': 1.986258625984192, 'learning_rate': 2.6583649545312085e-05, 'epoch': 1.54}
+{'loss': 1.6359, 'grad_norm': 1.9504458904266357, 'learning_rate': 2.2488886718664148e-05, 'epoch': 1.58}
+{'loss': 1.4971, 'grad_norm': 2.0717806816101074, 'learning_rate': 1.869638799093052e-05, 'epoch': 1.62}
+{'loss': 1.6076, 'grad_norm': 2.053096055984497, 'learning_rate': 1.5220942676340365e-05, 'epoch': 1.66}
+{'loss': 1.5672, 'grad_norm': 2.1096694469451904, 'learning_rate': 1.2076103700427432e-05, 'epoch': 1.7}
+{'loss': 1.5229, 'grad_norm': 1.9908372163772583, 'learning_rate': 9.274134748733643e-06, 'epoch': 1.73}
+{'loss': 1.4818, 'grad_norm': 1.9127613306045532, 'learning_rate': 6.825962443062173e-06, 'epoch': 1.77}
+{'loss': 1.4441, 'grad_norm': 1.8118553161621094, 'learning_rate': 4.741133731774783e-06, 'epoch': 1.81}
+{'loss': 1.4962, 'grad_norm': 2.1056363582611084, 'learning_rate': 3.0277786602950776e-06, 'epoch': 1.85}
+{'loss': 1.5429, 'grad_norm': 1.9420679807662964, 'learning_rate': 1.6925786669984566e-06, 'epoch': 1.89}
+{'loss': 1.591, 'grad_norm': 2.069324016571045, 'learning_rate': 7.407405281233182e-07, 'epoch': 1.93}
+{'loss': 1.4198, 'grad_norm': 1.9472882747650146, 'learning_rate': 1.7597605330805788e-07, 'epoch': 1.97}
+{'train_runtime': 6963.9887, 'train_samples_per_second': 2.384, 'train_steps_per_second': 0.149, 'train_loss': 1.7178341327145379, 'epoch': 2.0}
+100% 1038/1038 [1:56:03<00:00,  6.71s/it]
+  trained in 116.2 min
+    eval gsm8k: 0.283   e.g. pred='Samantha has $100 + $25 = $<<100+25=125>>125.\nDaisy has $125 + $50 = $<<125+50=1'
+    eval wikisql: 0.727   e.g. pred='SELECT AVG Against FROM table WHERE Byes < 3'
+    eval xsum: 0.254   e.g. pred='A man who was attacked by a machete-hacking serial killer at a dental practice i'
+    eval pubmedqa: 0.300   e.g. pred='no'
+
+=== Stage 4/4: pubmedqa | 700 new + 460 replay rows ===
+The model is already on multiple devices. Skipping the move to device specified in `args`.
+{'loss': 0.3473, 'grad_norm': 0.6663179397583008, 'learning_rate': 0.00019517426695952358, 'epoch': 0.28}
+{'loss': 0.4436, 'grad_norm': 2.88968563079834, 'learning_rate': 0.00017265236394381633, 'epoch': 0.55}
+{'loss': 0.3263, 'grad_norm': 2.5653090476989746, 'learning_rate': 0.00013594077728375128, 'epoch': 0.83}
+{'loss': 0.3227, 'grad_norm': 1.5228337049484253, 'learning_rate': 9.220962192825968e-05, 'epoch': 1.1}
+{'loss': 0.2638, 'grad_norm': 1.923740267753601, 'learning_rate': 5.000000000000002e-05, 'epoch': 1.37}
+{'loss': 0.1931, 'grad_norm': 1.6157827377319336, 'learning_rate': 1.7555843965823992e-05, 'epoch': 1.65}
+{'loss': 0.1822, 'grad_norm': 2.7857401371002197, 'learning_rate': 1.21379981001305e-06, 'epoch': 1.92}
+{'train_runtime': 952.4745, 'train_samples_per_second': 2.436, 'train_steps_per_second': 0.153, 'train_loss': 0.2917982633799723, 'epoch': 2.0}
+100% 146/146 [15:52<00:00,  6.52s/it]
+  trained in 15.9 min
+    eval gsm8k: 0.267   e.g. pred='Samantha has $100 + $25 = $<<100+25=125>>125\nDaisy has $125 + $50 = $<<125+50=17'
+    eval wikisql: 0.733   e.g. pred='SELECT AVG Against FROM table WHERE Byes < 3'
+    eval xsum: 0.240   e.g. pred='A dentist who was attacked by a man who said he was "on a mission to kill" him h'
+    eval pubmedqa: 0.663   e.g. pred='no'
+
+Results matrix (rows = after training on, cols = evaluated on)
+after     gsm8k     wikisql   xsum      pubmedqa  
+base      0.033     0.013     0.141     0.547     
+gsm8k     0.363     0.013     0.138     0.503     
+wikisql   0.330     0.743     0.150     0.520     
+xsum      0.283     0.727     0.254     0.300     
+pubmedqa  0.267     0.733     0.240     0.663     
