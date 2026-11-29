@@ -1,7 +1,8 @@
 """
 Plots for the sequential-finetuning experiments (for the research presentation).
 
-Input: a folder containing run folders (or a single run folder). A run folder is
+Input: a consolidated results .json file (see random_results_0.02.json), or a folder containing run
+folders (or a single run folder). A run folder is
     <run>/after_<task>/results.json      (R matrix + replay / ratio / seed / order)
     <run>/tasks_log.txt                  (optional; HF Trainer log -> loss curves, runtimes)
 
@@ -12,6 +13,8 @@ Output, one directory per replay/ratio pair so it matches the values in results.
                                       forgetting_bwt   (seeds of one config -> mean +- std)
 
 Usage:
+    python Model_Visualization/visualize.py random_results_0.02.json
+    python Model_Visualization/visualize.py random_results_0.02.json bhuvana_results.json   (adds comparison plots)
     python Model_Visualization/visualize.py Random_Subset_Saved_Adapters/adapters
     python Model_Visualization/visualize.py <parent> --out my_plots --smooth 3 --format png,pdf
 """
@@ -167,6 +170,30 @@ def load_run(run_dir):
             parsed = parse_log(f.read())
         stages = [parsed[t] for t in best["order"] if t in parsed]
     return Run(run_dir, best["replay"], best.get("ratio", 0.0), best.get("seed", 0), best["order"], best["R"], stages)
+
+
+def load_json_run(path):
+    """Build a Run from a single consolidated results file (e.g. random_results_0.02.json):
+    {order, replay, ratio, seed, epochs, R, stages: {task: {n_new, n_replay, steps, train_time_s, log}}}"""
+    with open(path) as f:
+        d = json.load(f)
+    max_epoch = float(d.get("epochs") or 2.0)
+    stages = []
+    for t in d["order"]:
+        j = (d.get("stages") or {}).get(t)
+        if not j:
+            continue
+        st = Stage(t, j.get("n_new", 0), j.get("n_replay", 0))
+        for e in j.get("log", []):
+            st.epochs.append(float(e["epoch"]))
+            st.loss.append(float(e["loss"]))
+        st.total_steps = j.get("steps") or (max(e["step"] for e in j["log"]) if j.get("log") else 0)
+        if j.get("train_time_s") is not None:
+            st.runtime_min = j["train_time_s"] / 60
+        st.train_loss = j.get("final_train_loss")
+        st.steps = [e / max_epoch * st.total_steps for e in st.epochs]
+        stages.append(st)
+    return Run(path, d["replay"], d.get("ratio", 0.0), d.get("seed", 0), d["order"], d["R"], stages)
 
 
 # ------------------------------------------------------------------ helpers
@@ -474,17 +501,22 @@ def plot_cmp_metrics(groups, order):
 # ------------------------------------------------------------------ main
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("parent", help="folder with run folders (e.g. .../adapters) or a single run folder")
+    ap.add_argument("parent", nargs="+", help="results .json file(s) (e.g. random_results_0.02.json), a folder with "
+                    "run folders (e.g. .../adapters), or a single run folder")
     ap.add_argument("--out", default=os.path.join(HERE, "plots"), help="output root (default: Model_Visualization/plots)")
     ap.add_argument("--smooth", type=int, default=3, help="moving-average window for loss curves (1 = off)")
     ap.add_argument("--format", default="png", help="comma-separated, e.g. png,pdf,svg")
     args = ap.parse_args()
     formats = [f.strip() for f in args.format.split(",") if f.strip()]
 
-    run_dirs = find_run_dirs(args.parent)
-    if not run_dirs:
-        sys.exit(f"no run folders (with after_*/results.json) found under {args.parent}")
-    runs = [load_run(d) for d in run_dirs]
+    runs = []
+    for p in args.parent:
+        if os.path.isfile(p) and p.endswith(".json"):
+            runs.append(load_json_run(p))
+        else:
+            runs += [load_run(d) for d in find_run_dirs(p)]
+    if not runs:
+        sys.exit(f"no results .json files or run folders (with after_*/results.json) found in {args.parent}")
     written = []
 
     for run in runs:
