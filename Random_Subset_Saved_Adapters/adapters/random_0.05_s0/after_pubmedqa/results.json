@@ -1,0 +1,44 @@
+{
+  "order": [
+    "gsm8k",
+    "wikisql",
+    "xsum",
+    "pubmedqa"
+  ],
+  "replay": "random",
+  "ratio": 0.05,
+  "seed": 0,
+  "resumed_from": "/content/drive/MyDrive/S2L_Random_5_Percent/after_wikisql",
+  "R": {
+    "base": {
+      "gsm8k": 0.03333333333333333,
+      "wikisql": 0.013333333333333334,
+      "xsum": 0.14103083800408175,
+      "pubmedqa": 0.5466666666666666
+    },
+    "gsm8k": {
+      "gsm8k": 0.36333333333333334,
+      "wikisql": 0.013333333333333334,
+      "xsum": 0.138311519988878,
+      "pubmedqa": 0.5033333333333333
+    },
+    "wikisql": {
+      "gsm8k": 0.31333333333333335,
+      "wikisql": 0.75,
+      "xsum": 0.14721381770467196,
+      "pubmedqa": 0.5533333333333333
+    },
+    "xsum": {
+      "gsm8k": 0.2966666666666667,
+      "wikisql": 0.74,
+      "xsum": 0.25548192804520786,
+      "pubmedqa": 0.27
+    },
+    "pubmedqa": {
+      "gsm8k": 0.34,
+      "wikisql": 0.7433333333333333,
+      "xsum": 0.2358346525274617,
+      "pubmedqa": 0.67
+    }
+  }
+}
