@@ -1,0 +1,226 @@
+Random 5% replay | seed 0 | 2 epochs | lr 0.0002 | batch 2 | accumulation 8
+GSM8K: independent reproduction; downstream training initialized from shared random 2% GSM8K adapter.
+Step indices reconstructed from logging interval 20.
+
+SOURCE: 03_GSM8K_Reproduction.ipynb, cell index 11 (zero-based)
+=== Stage 1/4: gsm8k | 7000 new + 0 replay rows ===
+Resuming from: Beginning
+The model is already on multiple devices. Skipping the move to device specified in `args`.
+{'loss': 0.5211, 'grad_norm': 0.8026975989341736, 'learning_rate': 0.00014074074074074076, 'epoch': 0.05}
+{'loss': 0.4611, 'grad_norm': 0.630719780921936, 'learning_rate': 0.00019990142983104358, 'epoch': 0.09}
+{'loss': 0.4556, 'grad_norm': 0.575169026851654, 'learning_rate': 0.00019929976014838389, 'epoch': 0.14}
+{'loss': 0.4395, 'grad_norm': 0.5858678817749023, 'learning_rate': 0.00019815447184204127, 'epoch': 0.18}
+{'loss': 0.4343, 'grad_norm': 0.6403473019599915, 'learning_rate': 0.00019647183481691661, 'epoch': 0.23}
+{'loss': 0.4224, 'grad_norm': 0.5664278268814087, 'learning_rate': 0.0001942610607047641, 'epoch': 0.27}
+{'loss': 0.4243, 'grad_norm': 0.5856188535690308, 'learning_rate': 0.00019153425243491928, 'epoch': 0.32}
+{'loss': 0.4219, 'grad_norm': 0.48463064432144165, 'learning_rate': 0.00018830633797655842, 'epoch': 0.37}
+{'loss': 0.4366, 'grad_norm': 0.5852318406105042, 'learning_rate': 0.00018459498861521736, 'epoch': 0.41}
+{'loss': 0.4205, 'grad_norm': 0.7090033292770386, 'learning_rate': 0.00018042052221096743, 'epoch': 0.46}
+{'loss': 0.4362, 'grad_norm': 0.5917285084724426, 'learning_rate': 0.00017580579196786373, 'epoch': 0.5}
+{'loss': 0.4305, 'grad_norm': 0.6123324036598206, 'learning_rate': 0.0001707760613235991, 'epoch': 0.55}
+{'loss': 0.4085, 'grad_norm': 0.5697056651115417, 'learning_rate': 0.00016535886564428366, 'epoch': 0.59}
+{'loss': 0.4305, 'grad_norm': 0.5176440477371216, 'learning_rate': 0.0001595838614815043, 'epoch': 0.64}
+{'loss': 0.407, 'grad_norm': 0.5240272879600525, 'learning_rate': 0.0001534826642169099, 'epoch': 0.69}
+{'loss': 0.4313, 'grad_norm': 0.6313077211380005, 'learning_rate': 0.00014708867498314015, 'epoch': 0.73}
+{'loss': 0.4038, 'grad_norm': 0.5595617890357971, 'learning_rate': 0.00014043689780862272, 'epoch': 0.78}
+{'loss': 0.4021, 'grad_norm': 0.4920758605003357, 'learning_rate': 0.00013356374798728437, 'epoch': 0.82}
+{'loss': 0.4143, 'grad_norm': 0.549983024597168, 'learning_rate': 0.0001265068527222589, 'epoch': 0.87}
+{'loss': 0.4231, 'grad_norm': 0.513176441192627, 'learning_rate': 0.000119304845134973, 'epoch': 0.91}
+{'loss': 0.4084, 'grad_norm': 0.5099363327026367, 'learning_rate': 0.00011199715276731093, 'epoch': 0.96}
+{'loss': 0.3945, 'grad_norm': 0.5416190028190613, 'learning_rate': 0.00010462378173470813, 'epoch': 1.0}
+{'loss': 0.3404, 'grad_norm': 0.6309314370155334, 'learning_rate': 9.722509771183151e-05, 'epoch': 1.05}
+{'loss': 0.3238, 'grad_norm': 0.5720475316047668, 'learning_rate': 8.984160494984506e-05, 'epoch': 1.1}
+{'loss': 0.3344, 'grad_norm': 0.6231657266616821, 'learning_rate': 8.251372453503593e-05, 'epoch': 1.14}
+{'loss': 0.3299, 'grad_norm': 0.5931546688079834, 'learning_rate': 7.52815731027278e-05, 'epoch': 1.19}
+{'loss': 0.3276, 'grad_norm': 0.6410049200057983, 'learning_rate': 6.818474321791817e-05, 'epoch': 1.23}
+{'loss': 0.3307, 'grad_norm': 0.6867709755897522, 'learning_rate': 6.126208662494875e-05, 'epoch': 1.28}
+{'loss': 0.3232, 'grad_norm': 0.5726891756057739, 'learning_rate': 5.455150155281513e-05, 'epoch': 1.32}
+{'loss': 0.3455, 'grad_norm': 0.6485207080841064, 'learning_rate': 4.808972524051526e-05, 'epoch': 1.37}
+{'loss': 0.3182, 'grad_norm': 0.7066332101821899, 'learning_rate': 4.1912132818262974e-05, 'epoch': 1.42}
+{'loss': 0.3265, 'grad_norm': 0.6015674471855164, 'learning_rate': 3.605254364559374e-05, 'epoch': 1.46}
+{'loss': 0.3299, 'grad_norm': 0.5565875172615051, 'learning_rate': 3.054303616657076e-05, 'epoch': 1.51}
+{'loss': 0.3334, 'grad_norm': 0.5899826288223267, 'learning_rate': 2.5413772295668225e-05, 'epoch': 1.55}
+{'loss': 0.3188, 'grad_norm': 0.8078809380531311, 'learning_rate': 2.069283229573724e-05, 'epoch': 1.6}
+{'loss': 0.3308, 'grad_norm': 0.5538976788520813, 'learning_rate': 1.6406061052016265e-05, 'epoch': 1.64}
+{'loss': 0.3114, 'grad_norm': 0.5570822358131409, 'learning_rate': 1.257692658376417e-05, 'epoch': 1.69}
+{'loss': 0.3107, 'grad_norm': 0.6478344202041626, 'learning_rate': 9.226391568095305e-06, 'epoch': 1.74}
+{'loss': 0.314, 'grad_norm': 0.6877068877220154, 'learning_rate': 6.372798579363326e-06, 'epoch': 1.78}
+{'loss': 0.329, 'grad_norm': 0.6644629836082458, 'learning_rate': 4.031769672352326e-06, 'epoch': 1.83}
+{'loss': 0.3171, 'grad_norm': 0.7434916496276855, 'learning_rate': 2.2161208590096403e-06, 'epoch': 1.87}
+{'loss': 0.3374, 'grad_norm': 0.6499122977256775, 'learning_rate': 9.357919469191845e-07, 'epoch': 1.92}
+{'loss': 0.3397, 'grad_norm': 0.7505438923835754, 'learning_rate': 1.9779212361584753e-07, 'epoch': 1.96}
+{'train_runtime': 4623.8205, 'train_samples_per_second': 3.028, 'train_steps_per_second': 0.189, 'train_loss': 0.37819502125047655, 'epoch': 2.0}
+100% 876/876 [1:17:03<00:00,  5.28s/it]
+  trained in 77.2 min
+    eval gsm8k: 0.363   e.g. pred='Samantha has $100 + $25 = $<<100+25=125>>125.\nDaisy has $125 + $50 = $<<125+50=1'
+    eval wikisql: 0.013   e.g. pred='SELECT Against FROM Millewa WHERE Byes < 3'
+    eval xsum: 0.138   e.g. pred='A 25-year-old dentist from Leeds was attacked by a man who claimed to be a "cowa'
+    eval pubmedqa: 0.503   e.g. pred='Yes, topical N-acety'
+
+Results matrix (rows = after training on, cols = evaluated on)
+after     gsm8k     wikisql   xsum      pubmedqa  
+base      0.033     0.013     0.141     0.547     
+gsm8k     0.363     0.013     0.138     0.503     
+
+
+SOURCE: 01_Random_5_Percent_WikiSQL.ipynb, cell index 16 (zero-based)
+=== Stage 2/4: wikisql | 8000 new + 350 replay rows ===
+The model is already on multiple devices. Skipping the move to device specified in `args`.
+{'loss': 0.5759, 'grad_norm': 2.199735403060913, 'learning_rate': 0.00011875, 'epoch': 0.04}
+{'loss': 0.2143, 'grad_norm': 1.8340613842010498, 'learning_rate': 0.00019997639044970784, 'epoch': 0.08}
+{'loss': 0.1945, 'grad_norm': 1.6363935470581055, 'learning_rate': 0.00019964893948689122, 'epoch': 0.11}
+{'loss': 0.1841, 'grad_norm': 1.301399827003479, 'learning_rate': 0.00019893748794484948, 'epoch': 0.15}
+{'loss': 0.1776, 'grad_norm': 0.8779922723770142, 'learning_rate': 0.00019784477742630952, 'epoch': 0.19}
+{'loss': 0.1665, 'grad_norm': 0.8762675523757935, 'learning_rate': 0.0001963750187284379, 'epoch': 0.23}
+{'loss': 0.1771, 'grad_norm': 0.9977399706840515, 'learning_rate': 0.0001945338756163907, 'epoch': 0.27}
+{'loss': 0.1508, 'grad_norm': 1.688201904296875, 'learning_rate': 0.0001923284429978017, 'epoch': 0.31}
+{'loss': 0.1689, 'grad_norm': 1.3451424837112427, 'learning_rate': 0.00018976721958231438, 'epoch': 0.34}
+{'loss': 0.1659, 'grad_norm': 0.8920917510986328, 'learning_rate': 0.00018686007513151514, 'epoch': 0.38}
+{'loss': 0.139, 'grad_norm': 0.987582802772522, 'learning_rate': 0.0001836182124254711, 'epoch': 0.42}
+{'loss': 0.157, 'grad_norm': 1.1961902379989624, 'learning_rate': 0.00018005412409243606, 'epoch': 0.46}
+{'loss': 0.1651, 'grad_norm': 1.0064164400100708, 'learning_rate': 0.0001761815444680822, 'epoch': 0.5}
+{'loss': 0.1788, 'grad_norm': 1.2449626922607422, 'learning_rate': 0.00017201539666977043, 'epoch': 0.54}
+{'loss': 0.1597, 'grad_norm': 0.9685325026512146, 'learning_rate': 0.00016757173508980965, 'epoch': 0.57}
+{'loss': 0.1608, 'grad_norm': 0.8748564720153809, 'learning_rate': 0.00016286768352930973, 'epoch': 0.61}
+{'loss': 0.1483, 'grad_norm': 1.176442265510559, 'learning_rate': 0.00015792136921103124, 'epoch': 0.65}
+{'loss': 0.1379, 'grad_norm': 0.5971747636795044, 'learning_rate': 0.00015275185292551585, 'epoch': 0.69}
+{'loss': 0.142, 'grad_norm': 1.2910027503967285, 'learning_rate': 0.00014737905557968105, 'epoch': 0.73}
+{'loss': 0.1262, 'grad_norm': 0.6537969708442688, 'learning_rate': 0.00014182368143092768, 'epoch': 0.77}
+{'loss': 0.146, 'grad_norm': 1.1330622434616089, 'learning_rate': 0.00013610713830257954, 'epoch': 0.8}
+{'loss': 0.1666, 'grad_norm': 1.0080925226211548, 'learning_rate': 0.0001302514550881076, 'epoch': 0.84}
+{'loss': 0.1566, 'grad_norm': 0.6219512224197388, 'learning_rate': 0.0001242791968620394, 'epoch': 0.88}
+{'loss': 0.1154, 'grad_norm': 0.8497143983840942, 'learning_rate': 0.0001182133779246766, 'epoch': 0.92}
+{'loss': 0.1345, 'grad_norm': 0.9527005553245544, 'learning_rate': 0.00011207737311570559, 'epoch': 0.96}
+{'loss': 0.1616, 'grad_norm': 0.5896404385566711, 'learning_rate': 0.00010589482773845727, 'epoch': 1.0}
+{'loss': 0.0818, 'grad_norm': 0.5986668467521667, 'learning_rate': 9.968956644192617e-05, 'epoch': 1.03}
+{'loss': 0.0673, 'grad_norm': 1.3525718450546265, 'learning_rate': 9.348550141167472e-05, 'epoch': 1.07}
+{'loss': 0.0752, 'grad_norm': 1.1402226686477661, 'learning_rate': 8.730654022341256e-05, 'epoch': 1.11}
+{'loss': 0.0624, 'grad_norm': 0.6469399929046631, 'learning_rate': 8.117649371433994e-05, 'epoch': 1.15}
+{'loss': 0.0849, 'grad_norm': 0.7862159609794617, 'learning_rate': 7.511898422727642e-05, 'epoch': 1.19}
+{'loss': 0.069, 'grad_norm': 0.4945473372936249, 'learning_rate': 6.915735458115884e-05, 'epoch': 1.23}
+{'loss': 0.0681, 'grad_norm': 0.6448318958282471, 'learning_rate': 6.331457811869437e-05, 'epoch': 1.26}
+{'loss': 0.0846, 'grad_norm': 1.010164737701416, 'learning_rate': 5.76131701778025e-05, 'epoch': 1.3}
+{'loss': 0.0805, 'grad_norm': 1.796267032623291, 'learning_rate': 5.207510132799436e-05, 'epoch': 1.34}
+{'loss': 0.0713, 'grad_norm': 0.578860878944397, 'learning_rate': 4.6721712706035236e-05, 'epoch': 1.38}
+{'loss': 0.0612, 'grad_norm': 2.7995805740356445, 'learning_rate': 4.157363377714819e-05, 'epoch': 1.42}
+{'loss': 0.0631, 'grad_norm': 0.485971599817276, 'learning_rate': 3.6650702838667464e-05, 'epoch': 1.46}
+{'loss': 0.0663, 'grad_norm': 1.3882830142974854, 'learning_rate': 3.197189057248491e-05, 'epoch': 1.49}
+{'loss': 0.08, 'grad_norm': 0.757513701915741, 'learning_rate': 2.7555226940881583e-05, 'epoch': 1.53}
+{'loss': 0.0645, 'grad_norm': 0.5527599453926086, 'learning_rate': 2.3417731707454737e-05, 'epoch': 1.57}
+{'loss': 0.0576, 'grad_norm': 0.7003126740455627, 'learning_rate': 1.957534885087944e-05, 'epoch': 1.61}
+{'loss': 0.0738, 'grad_norm': 0.5309768915176392, 'learning_rate': 1.604288512424439e-05, 'epoch': 1.65}
+{'loss': 0.066, 'grad_norm': 0.6292681097984314, 'learning_rate': 1.2833952996724863e-05, 'epoch': 1.69}
+{'loss': 0.0585, 'grad_norm': 0.4360973834991455, 'learning_rate': 9.960918197469771e-06, 'epoch': 1.72}
+{'loss': 0.0751, 'grad_norm': 1.3222049474716187, 'learning_rate': 7.434852063843278e-06, 'epoch': 1.76}
+{'loss': 0.062, 'grad_norm': 0.4543854594230652, 'learning_rate': 5.265488877649816e-06, 'epoch': 1.8}
+{'loss': 0.08, 'grad_norm': 2.942342519760132, 'learning_rate': 3.461188353747702e-06, 'epoch': 1.84}
+{'loss': 0.0642, 'grad_norm': 0.8598437905311584, 'learning_rate': 2.028903425603612e-06, 'epoch': 1.88}
+{'loss': 0.0682, 'grad_norm': 0.8515138626098633, 'learning_rate': 9.741534519267736e-07, 'epoch': 1.92}
+{'loss': 0.0537, 'grad_norm': 0.5769396424293518, 'learning_rate': 3.0100294763238946e-07, 'epoch': 1.95}
+{'loss': 0.0633, 'grad_norm': 1.0659109354019165, 'learning_rate': 1.2045921095127366e-08, 'epoch': 1.99}
+{'train_runtime': 2675.1442, 'train_samples_per_second': 6.243, 'train_steps_per_second': 0.39, 'train_loss': 0.1223876982984415, 'epoch': 2.0}
+100% 1044/1044 [44:35<00:00,  2.56s/it]
+  trained in 44.7 min
+    eval gsm8k: 0.313   e.g. pred='Samantha has $100 + $25 = $<<100+25=125>>125.\nDaisy has $125 + $50 = $<<125+50=1'
+    eval wikisql: 0.750   e.g. pred='SELECT AVG Against FROM table WHERE Byes < 3'
+    eval xsum: 0.147   e.g. pred='A 25-year-old dentist from Leeds, who was attacked by a white supremacist, has b'
+    eval pubmedqa: 0.553   e.g. pred='no'
+
+
+
+SOURCE: 02_Random_5_Percent_XSum_PubMedQA.ipynb, cell index 11 (zero-based)
+=== Stage 3/4: xsum | 8000 new + 750 replay rows ===
+The model is already on multiple devices. Skipping the move to device specified in `args`.
+{'loss': 1.8487, 'grad_norm': 2.0138182640075684, 'learning_rate': 0.00011515151515151516, 'epoch': 0.04}
+{'loss': 1.7882, 'grad_norm': 2.392852544784546, 'learning_rate': 0.00019998421916206353, 'epoch': 0.07}
+{'loss': 1.7027, 'grad_norm': 1.8959728479385376, 'learning_rate': 0.00019970380946820017, 'epoch': 0.11}
+{'loss': 1.8835, 'grad_norm': 1.878642201423645, 'learning_rate': 0.00019907384616025663, 'epoch': 0.15}
+{'loss': 1.5512, 'grad_norm': 1.3353731632232666, 'learning_rate': 0.0001980965378394107, 'epoch': 0.18}
+{'loss': 1.8335, 'grad_norm': 1.7734869718551636, 'learning_rate': 0.00019677531087078774, 'epoch': 0.22}
+{'loss': 1.6997, 'grad_norm': 1.814320683479309, 'learning_rate': 0.00019511479737089726, 'epoch': 0.26}
+{'loss': 1.7717, 'grad_norm': 1.6604787111282349, 'learning_rate': 0.00019312081896780158, 'epoch': 0.29}
+{'loss': 1.7332, 'grad_norm': 1.6896986961364746, 'learning_rate': 0.0001908003663909514, 'epoch': 0.33}
+{'loss': 1.7717, 'grad_norm': 1.4424160718917847, 'learning_rate': 0.00018816157496224533, 'epoch': 0.37}
+{'loss': 1.8565, 'grad_norm': 1.9326280355453491, 'learning_rate': 0.00018521369607423923, 'epoch': 0.4}
+{'loss': 1.7316, 'grad_norm': 2.0766496658325195, 'learning_rate': 0.00018196706475550096, 'epoch': 0.44}
+{'loss': 1.7225, 'grad_norm': 1.8465431928634644, 'learning_rate': 0.0001784330634368233, 'epoch': 0.48}
+{'loss': 1.6113, 'grad_norm': 1.8516350984573364, 'learning_rate': 0.00017462408204532834, 'epoch': 0.51}
+{'loss': 1.7926, 'grad_norm': 1.7577226161956787, 'learning_rate': 0.00017055347456636997, 'epoch': 0.55}
+{'loss': 1.815, 'grad_norm': 1.8664836883544922, 'learning_rate': 0.00016623551222552484, 'epoch': 0.59}
+{'loss': 1.6661, 'grad_norm': 2.1279027462005615, 'learning_rate': 0.00016168533345481227, 'epoch': 0.62}
+{'loss': 1.7527, 'grad_norm': 2.0762887001037598, 'learning_rate': 0.00015691889081855754, 'epoch': 0.66}
+{'loss': 1.6748, 'grad_norm': 1.4762681722640991, 'learning_rate': 0.00015195289508497192, 'epoch': 0.69}
+{'loss': 1.7134, 'grad_norm': 2.0598180294036865, 'learning_rate': 0.00014680475663953062, 'epoch': 0.73}
+{'loss': 1.7081, 'grad_norm': 1.8773969411849976, 'learning_rate': 0.00014149252444554792, 'epoch': 0.77}
+{'loss': 1.7414, 'grad_norm': 2.213583469390869, 'learning_rate': 0.00013603482276594966, 'epoch': 0.8}
+{'loss': 1.6088, 'grad_norm': 1.900242805480957, 'learning_rate': 0.00013045078586809076, 'epoch': 0.84}
+{'loss': 1.7404, 'grad_norm': 1.5701195001602173, 'learning_rate': 0.00012475999094053826, 'epoch': 0.88}
+{'loss': 1.6417, 'grad_norm': 1.896976351737976, 'learning_rate': 0.00011898238945700737, 'epoch': 0.91}
+{'loss': 1.7064, 'grad_norm': 1.689022421836853, 'learning_rate': 0.000113138237228084, 'epoch': 0.95}
+{'loss': 1.686, 'grad_norm': 1.7335264682769775, 'learning_rate': 0.00010724802338596642, 'epoch': 0.99}
+{'loss': 1.5029, 'grad_norm': 1.7562755346298218, 'learning_rate': 0.00010133239855119951, 'epoch': 1.02}
+{'loss': 1.4378, 'grad_norm': 2.868837356567383, 'learning_rate': 9.541210243324442e-05, 'epoch': 1.06}
+{'loss': 1.379, 'grad_norm': 1.9475237131118774, 'learning_rate': 8.9507891118709e-05, 'epoch': 1.1}
+{'loss': 1.4093, 'grad_norm': 2.06889009475708, 'learning_rate': 8.36404643021616e-05, 'epoch': 1.13}
+{'loss': 1.3347, 'grad_norm': 1.8727892637252808, 'learning_rate': 7.783039271465061e-05, 'epoch': 1.17}
+{'loss': 1.3676, 'grad_norm': 1.9407979249954224, 'learning_rate': 7.209804600436019e-05, 'epoch': 1.21}
+{'loss': 1.3568, 'grad_norm': 1.671695590019226, 'learning_rate': 6.646352132224594e-05, 'epoch': 1.24}
+{'loss': 1.5235, 'grad_norm': 1.9004160165786743, 'learning_rate': 6.0946572863024896e-05, 'epoch': 1.28}
+{'loss': 1.3578, 'grad_norm': 2.027751922607422, 'learning_rate': 5.556654260854209e-05, 'epoch': 1.32}
+{'loss': 1.3415, 'grad_norm': 1.7742596864700317, 'learning_rate': 5.0342292516322945e-05, 'epoch': 1.35}
+{'loss': 1.3224, 'grad_norm': 1.3217132091522217, 'learning_rate': 4.529213839105276e-05, 'epoch': 1.39}
+{'loss': 1.3671, 'grad_norm': 2.057164430618286, 'learning_rate': 4.0433785670824254e-05, 'epoch': 1.43}
+{'loss': 1.315, 'grad_norm': 1.325150489807129, 'learning_rate': 3.578426735328205e-05, 'epoch': 1.46}
+{'loss': 1.5206, 'grad_norm': 1.9510587453842163, 'learning_rate': 3.135988427928969e-05, 'epoch': 1.5}
+{'loss': 1.5052, 'grad_norm': 1.8178504705429077, 'learning_rate': 2.717614798347995e-05, 'epoch': 1.54}
+{'loss': 1.3975, 'grad_norm': 2.0221264362335205, 'learning_rate': 2.324772631205013e-05, 'epoch': 1.57}
+{'loss': 1.3748, 'grad_norm': 2.0715887546539307, 'learning_rate': 1.9588391998461485e-05, 'epoch': 1.61}
+{'loss': 1.2771, 'grad_norm': 2.035141706466675, 'learning_rate': 1.6210974377332856e-05, 'epoch': 1.65}
+{'loss': 1.4118, 'grad_norm': 2.1438443660736084, 'learning_rate': 1.3127314405815471e-05, 'epoch': 1.68}
+{'loss': 1.361, 'grad_norm': 1.6507487297058105, 'learning_rate': 1.0348223150140257e-05, 'epoch': 1.72}
+{'loss': 1.4079, 'grad_norm': 1.852717638015747, 'learning_rate': 7.88344388288087e-06, 'epoch': 1.76}
+{'loss': 1.4356, 'grad_norm': 1.9526606798171997, 'learning_rate': 5.741617923816123e-06, 'epoch': 1.79}
+{'loss': 1.3049, 'grad_norm': 1.577855110168457, 'learning_rate': 3.930254344151152e-06, 'epoch': 1.83}
+{'loss': 1.371, 'grad_norm': 1.6881729364395142, 'learning_rate': 2.4557036403119793e-06, 'epoch': 1.86}
+{'loss': 1.3853, 'grad_norm': 1.9643275737762451, 'learning_rate': 1.3231354696107812e-06, 'epoch': 1.9}
+{'loss': 1.4049, 'grad_norm': 2.2941668033599854, 'learning_rate': 5.365205258392347e-07, 'epoch': 1.94}
+{'loss': 1.3927, 'grad_norm': 1.5418603420257568, 'learning_rate': 9.86166183323145e-08, 'epoch': 1.97}
+{'train_runtime': 8102.571, 'train_samples_per_second': 2.16, 'train_steps_per_second': 0.135, 'train_loss': 1.5595032467048826, 'epoch': 2.0}
+100% 1094/1094 [2:15:02<00:00,  7.41s/it]
+  trained in 135.2 min
+    eval gsm8k: 0.297   e.g. pred='Samantha has $100 + $25 = $<<100+25=125>>125.\nDaisy has $125 + $50 = $<<125+50=1'
+    eval wikisql: 0.740   e.g. pred='SELECT AVG Against FROM table WHERE Byes < 3'
+    eval xsum: 0.255   e.g. pred='A man who was attacked by a machete-hacking suspect in a shop in Wales has told '
+    eval pubmedqa: 0.270   e.g. pred='maybe'
+
+
+
+SOURCE: 02_Random_5_Percent_XSum_PubMedQA.ipynb, cell index 11 (zero-based)
+=== Stage 4/4: pubmedqa | 700 new + 1150 replay rows ===
+The model is already on multiple devices. Skipping the move to device specified in `args`.
+{'loss': 0.3248, 'grad_norm': 2.578390121459961, 'learning_rate': 0.0001985996037070505, 'epoch': 0.17}
+{'loss': 0.3358, 'grad_norm': 1.3920531272888184, 'learning_rate': 0.0001901832526405114, 'epoch': 0.35}
+{'loss': 0.3558, 'grad_norm': 1.5079612731933594, 'learning_rate': 0.0001747798090498532, 'epoch': 0.52}
+{'loss': 0.3725, 'grad_norm': 2.1028060913085938, 'learning_rate': 0.00015358267949789966, 'epoch': 0.69}
+{'loss': 0.3463, 'grad_norm': 1.6986602544784546, 'learning_rate': 0.00012823414568428768, 'epoch': 0.86}
+{'loss': 0.3332, 'grad_norm': 1.1475536823272705, 'learning_rate': 0.00010069812602979615, 'epoch': 1.03}
+{'loss': 0.2412, 'grad_norm': 1.9571962356567383, 'learning_rate': 7.310801793847344e-05, 'epoch': 1.21}
+{'loss': 0.2247, 'grad_norm': 1.1915124654769897, 'learning_rate': 4.7601409402992106e-05, 'epoch': 1.38}
+{'loss': 0.211, 'grad_norm': 0.9371783137321472, 'learning_rate': 2.615446593741161e-05, 'epoch': 1.55}
+{'loss': 0.2363, 'grad_norm': 1.8861268758773804, 'learning_rate': 1.042882397605871e-05, 'epoch': 1.73}
+{'loss': 0.2212, 'grad_norm': 1.291960597038269, 'learning_rate': 1.6428529186614195e-06, 'epoch': 1.9}
+{'train_runtime': 1576.2358, 'train_samples_per_second': 2.347, 'train_steps_per_second': 0.147, 'train_loss': 0.2855117444334359, 'epoch': 2.0}
+100% 232/232 [26:16<00:00,  6.79s/it]
+  trained in 26.3 min
+    eval gsm8k: 0.340   e.g. pred='Samantha has $100 + $25 = $<<100+25=125>>125.\nDaisy has $125 + $50 = $<<125+50=1'
+    eval wikisql: 0.743   e.g. pred='SELECT AVG Against FROM table WHERE Byes < 3'
+    eval xsum: 0.236   e.g. pred='A dentist who was attacked by a man who claimed to be a "coward" during a court '
+    eval pubmedqa: 0.670   e.g. pred='no'
+
+Results matrix (rows = after training on, cols = evaluated on)
+after     gsm8k     wikisql   xsum      pubmedqa  
+base      0.033     0.013     0.141     0.547     
+gsm8k     0.363     0.013     0.138     0.503     
+wikisql   0.313     0.750     0.147     0.553     
+xsum      0.297     0.740     0.255     0.270     
+pubmedqa  0.340     0.743     0.236     0.670     
