@@ -1,0 +1,2 @@
+run,avg_final,forgetting,BWT,final_gsm8k,final_wikisql,final_xsum,final_pubmedqa,zeroshot_gsm8k,zeroshot_wikisql,zeroshot_xsum,zeroshot_pubmedqa
+random_0.05_s0,0.4973,0.0165,-0.0165,0.3400,0.7433,0.2358,0.6700,0.0333,0.0133,0.1410,0.5467
